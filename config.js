@@ -5,7 +5,7 @@
 // export const BASE_PATH = '';
 
 // Für Project Page (limlleonard.github.io/portfolio):
-export const BASE_PATH = '/portfolio';
+export const BASE_PATH = "/portfolio-vite";
 
 // Für lokale Entwicklung:
 // export const BASE_PATH = '';

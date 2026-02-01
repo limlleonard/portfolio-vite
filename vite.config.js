@@ -1,24 +1,24 @@
 // vite.config.js
-import { defineConfig } from 'vite';
+import { defineConfig } from "vite";
 
 export default defineConfig({
   // Ändere 'portfolio' zu deinem Repo-Namen!
-  base: '/portfolio/',
-  
+  base: "/portfolio-vite/",
+
   build: {
-    outDir: 'dist',
-    assetsDir: 'assets',
+    outDir: "dist",
+    assetsDir: "assets",
     sourcemap: false,
-    minify: 'terser',
+    minify: "terser",
     rollupOptions: {
       output: {
-        manualChunks: undefined
-      }
-    }
+        manualChunks: undefined,
+      },
+    },
   },
-  
+
   server: {
     port: 3000,
-    open: true
-  }
+    open: true,
+  },
 });
